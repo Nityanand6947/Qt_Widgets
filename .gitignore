@@ -1,0 +1,56 @@
+# ===== Qt / C++ build artifacts =====
+*.o
+*.obj
+*.lo
+*.la
+*.a
+*.lib
+*.so
+*.so.*
+*.dll
+*.dylib
+*.exe
+
+# ===== Qt generated files =====
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+
+# ===== Qt Creator =====
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+*.qmlc
+*.qmlcache
+
+# ===== Build directories (anywhere) =====
+build/
+build-*/
+*/build/
+*/build-*/
+
+# ===== Make / CMake =====
+Makefile
+Makefile.*
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+
+# ===== Debug / Release folders =====
+debug/
+release/
+Debug/
+Release/
+
+# ===== IDE files =====
+.vscode/
+.idea/
+*.swp
+*~
+
+# ===== OS junk =====
+.DS_Store
+Thumbs.db

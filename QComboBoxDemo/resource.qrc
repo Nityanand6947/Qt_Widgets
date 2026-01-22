@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/img"/>
+    <qresource prefix="/">
+        <file>resource/icons8-close-window-48.png</file>
+        <file>resource/icons8-emergency-exit-24.png</file>
+        <file>resource/icons8-opened-folder-50.png</file>
+    </qresource>
+</RCC>
